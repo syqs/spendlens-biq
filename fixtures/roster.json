@@ -1,0 +1,1 @@
+{"source":"Blockchain IQ","data":{"asOf":"2026-12-23","lastProbeAt":"2026-12-23T12:00:00Z","sellers":[{"hostnames":["api.example.com"],"grade":"A","score":94,"network":"eip155:8453","resources":3,"uptime7d":0.99},{"hostnames":["risky.example.com"],"grade":"D","score":42,"network":"eip155:8453","resources":1,"uptime7d":0.5}]}}

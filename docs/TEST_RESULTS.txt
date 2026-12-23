@@ -1,0 +1,35 @@
+
+> biq-x402-spend-lens@0.1.0 test
+> node --test test/*.test.mjs
+
+✔ selects only pinned Base offer despite other networks (1.149548ms)
+✔ rejects price hike (0.624024ms)
+✔ rejects wrong token (0.230399ms)
+✔ rejects wrong seller (0.104698ms)
+✔ rejects wrong network (0.120221ms)
+✔ rejects untrusted URL (0.156597ms)
+✔ rejects v1 (0.085319ms)
+✔ rejects unbounded authorization (0.104748ms)
+✔ rejects permit2 (0.204059ms)
+✔ rejects incorrect domain (0.251129ms)
+✔ rejects ambiguous quote (0.272102ms)
+✔ rejects a missing settlement receipt (0.130137ms)
+✔ rejects wrong settlement amount (0.140262ms)
+✔ rejects wrong payer (0.067502ms)
+✔ real AI SDK execute -> real x402 signing -> mocked paid transport -> receipt -> seller screening (31.224064ms)
+✔ approval hash mismatch has zero signed requests and no reservation (1.958401ms)
+✔ ambiguous network failure blocks duplicate even after process restart (12.022342ms)
+✔ two simultaneous calls cannot sign twice (10.943327ms)
+✔ missing settlement header locks after a single request (10.112635ms)
+✔ chain verification independently matches USDC transfer and authorization nonce (8.671401ms)
+✔ seller evidence stale, missing, low grade and exact hostname (1.159233ms)
+✔ MetaMask EIP-712 serialization keeps domain and signing digest; old serialization loses domain (17.21966ms)
+✔ specific recovery requires expired and unused authorization on Base, not generic failure (5.309889ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1114.095091
